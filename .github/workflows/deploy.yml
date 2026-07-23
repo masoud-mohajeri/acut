@@ -1,7 +1,7 @@
 name: Deploy Vite app to GitHub Pages
 on:
   push:
-    branches: [main]
+    branches: [main, master]
   workflow_dispatch:
 permissions:
   contents: read
@@ -30,6 +30,9 @@ jobs:
         run: yarn install --frozen-lockfile
       - name: Build
         run: yarn build
+        env:
+          # Required so Vite-generated asset URLs work under /REPOSITORY_NAME/.
+          VITE_BASE_PATH: /${{ github.event.repository.name }}/
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

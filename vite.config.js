@@ -3,7 +3,7 @@ import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   plugins: [react()],
-  // For a GitHub project page, replace '/' with '/YOUR_REPOSITORY_NAME/'.
-  // Keep '/' when deploying to a custom domain or username.github.io repository.
-  base: "/",
+  // GitHub Actions supplies this as '/REPOSITORY_NAME/' for project pages.
+  // Leave it unset for local development, a custom domain, or username.github.io.
+  base: process.env.VITE_BASE_PATH || "/",
 });
