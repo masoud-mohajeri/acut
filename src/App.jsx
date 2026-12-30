@@ -83,7 +83,7 @@ export default function App() {
           <div className="brand-copy">
             <p>گردونه اختصاصی مشتریان</p>
             <h1>
-              آرایشگاه <b>A Cut</b> علیرضا منتقمی
+              آرایشگاه <b>Montix</b> علیرضا منتقمی
             </h1>
           </div>
           <div className="sparkle" aria-hidden="true">
@@ -126,7 +126,7 @@ export default function App() {
           </p>
         </section>
         <footer className="footer-note">
-          <span>✦</span> با عشق برای مشتریان A Cut <span>✦</span>
+          <span>✦</span> با عشق برای مشتریان Montix <span>✦</span>
         </footer>
       </section>
       {modal && (

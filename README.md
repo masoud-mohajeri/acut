@@ -1,4 +1,4 @@
-# A Cut Prize Wheel
+# Montix Prize Wheel
 
 A frontend-only, mobile-first Persian prize wheel made with React + Vite.
 

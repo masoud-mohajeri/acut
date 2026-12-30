@@ -141,7 +141,7 @@ export default function PrizeWheel({
             strokeWidth="2"
           />
           <text x="160" y="157" textAnchor="middle" className="hub-text">
-            A CUT
+            Montix
           </text>
           <text x="160" y="170" textAnchor="middle" className="hub-subtext">
             PRIZE

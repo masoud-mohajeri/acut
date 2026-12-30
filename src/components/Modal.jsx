@@ -42,7 +42,7 @@ export default function Modal({ variant = "preview", prize, onClose }) {
           {isWinner ? "✦" : "i"}
         </div>
         <p className="modal-kicker">
-          {isWinner ? "گردونه جوایز A Cut" : "شفافیت در انتخاب جایزه"}
+          {isWinner ? "گردونه جوایز Montix" : "شفافیت در انتخاب جایزه"}
         </p>
         <h2 id="modal-title">{isWinner ? "تبریک!" : "جزئیات گزینه"}</h2>
         {isWinner ? (
